@@ -1,0 +1,1 @@
+The bundle class is what is used for storing data so that it may be saved.
