@@ -1,0 +1,1 @@
+It's the folder that has classes for a lot of the game structure, as well as other folders for many abstract classes that reside within their own package/folder
